@@ -6,5 +6,5 @@
 - [Matthijs' profile](https://github.com/webbasedcode/documentation/blob/main/doc/members/Matthijs.md)
 - [Vincent's profile](https://github.com/webbasedcode/documentation/blob/main/doc/members/Vincent.md)
 
-## Functioneel ontwerp
- - [Link to Functioneel ontwerp]()
+## Functional design
+ - [Link to Functional design]()
