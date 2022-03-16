@@ -16,7 +16,7 @@
 
 ## [User Stories]()
 
-## [Functioneel Ontwerp]()
+## [Functional design]()
 - [Domain model]()
   - [Conceptueel domain model]()
   - [User Stories]()
