@@ -7,4 +7,4 @@
 - [Vincent's profile](https://github.com/webbasedcode/documentation/blob/main/doc/members/Vincent.md)
 
 ## Functional design
- - [Link to Functional design]()
+ - [Link to functional design]()
