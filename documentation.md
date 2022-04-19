@@ -43,34 +43,19 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 ## Component Diagram
 ![image of Component Diagram](https://github.com/webbasedcode/documentation/blob/main/doc/model/Component%20Diagram%20-%20Codelaborative.jpg)
 
-***
+<!-- ***
 
-<!-- 
 # Physical
 ## Deployment diagram
- -->
 
-***
+***  
+
+# Retrospective
+## Sprint 1
+## Sprint 2
+## Sprint 3
+## Sprint 4 -->
 
 
 
-<!---
-## Visie/Scope
-- [Cause/issue]()
-- [Vision and the assignment]()
-   - [Vision]()
-   - [MVP's]()
-- [Learning Stories]()
 
-## [User Stories]()
-
-## [Functional design]()
-- [Domain model]()
-  - [Conceptueel domain model]()
-  - [User Stories]()
-  - [Conclusion]()
-- [Domains]()
-- [Cumulatieve Sitemap & Wireframes]()
-
-## [Actor templates]()
--->
