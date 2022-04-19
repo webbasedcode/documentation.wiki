@@ -16,17 +16,18 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 ### Conceptual class diagram
 ![image of conceptual domain model](https://github.com/webbasedcode/documentation/blob/main/doc/model/conceptual%20domainmodel%20-%20codelaborative.png)
 
+<!-- ## State Diagram --> 
+
 ***
 
 # Process
 ## Sequence Diagram 
 ### Account
 ![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/sequence%20diagram%20-%20codelaborative%20-%20Account.jpg)
-
 ### Coder
 ![image of Sequence Diagram of Coder](https://github.com/webbasedcode/documentation/blob/main/doc/model/sequence%20diagram%20-%20codelaborative%20-%20Coder.png)
 
-## Activity diagram
+<-- ## Activity diagram -->
 
 ***
 
@@ -34,10 +35,8 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 ## Packages
 ### Amount of packages
 ![image of Amount of packages](https://github.com/webbasedcode/documentation/blob/main/doc/model/amount%20of%20packages%20%26%20dependencies.png)
-
 ### Packages used
 ![image of Packages used](https://github.com/webbasedcode/documentation/blob/main/doc/model/current%20packages%20%26%20dependencies.png)
-
 ### Package Diagram
 ![image of Package Diagram](https://github.com/webbasedcode/documentation/blob/main/doc/model/Package%20Diagram%20-%20Codelaborative.jpg)
 
@@ -46,8 +45,10 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 
 ***
 
-<!-- # Physical
-(dit heeft deze sprint nog weinig betrekking) -->
+<!-- 
+# Physical
+## Deployment diagram
+ -->
 
 ***
 
