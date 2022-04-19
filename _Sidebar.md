@@ -6,8 +6,11 @@
 - [Matthijs' profile](https://github.com/webbasedcode/documentation/blob/main/doc/members/Matthijs.md)
 - [Vincent's profile](https://github.com/webbasedcode/documentation/blob/main/doc/members/Vincent.md)
 
+# Documentation
+- [link to documentation](https://github.com/webbasedcode/documentation/wiki/documentation)
+
+<!--
 ## Visie/Scope
-- [Organizational Context]()
 - [Cause/issue]()
 - [Vision and the assignment]()
    - [Vision]()
@@ -25,3 +28,4 @@
 - [Cumulatieve Sitemap & Wireframes]()
 
 ## [Actor templates]()
+-->
