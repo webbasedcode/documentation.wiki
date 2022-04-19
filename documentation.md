@@ -27,7 +27,7 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 ### Coder
 ![image of Sequence Diagram of Coder](https://github.com/webbasedcode/documentation/blob/main/doc/model/sequence%20diagram%20-%20codelaborative%20-%20Coder.png)
 
-<-- ## Activity diagram -->
+<!-- ## Activity diagram -->
 
 ***
 
