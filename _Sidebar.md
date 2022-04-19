@@ -6,26 +6,24 @@
 - [Matthijs' profile](https://github.com/webbasedcode/documentation/blob/main/doc/members/Matthijs.md)
 - [Vincent's profile](https://github.com/webbasedcode/documentation/blob/main/doc/members/Vincent.md)
 
-# Documentation
-- [link to documentation](https://github.com/webbasedcode/documentation/wiki/documentation)
+[]()
+# [Documentation](https://github.com/webbasedcode/documentation/wiki/documentation)
+- Scenario
+  - [User Stories, Learning Stories & EPIC's]()
 
-<!--
-## Visie/Scope
-- [Cause/issue]()
-- [Vision and the assignment]()
-   - [Vision]()
-   - [MVP's]()
-- [Learning Stories]()
+- Logical
+  - [Class diagram]()
+<!-- [State Diagram]() --> 
 
-## [User Stories]()
+- Process
+  - [Sequence Diagram]() 
+<!-- - [Activity diagram]() -->
 
-## [Functional design]()
-- [Domain model]()
-  - [Conceptueel domain model]()
-  - [User Stories]()
-  - [Conclusion]()
-- [Domains]()
-- [Cumulatieve Sitemap & Wireframes]()
+- Development
+  - [Packages]()
+  - [Component Diagram]()
 
-## [Actor templates]()
--->
+<!-- 
+- Physical
+  - [Deployment diagram]()
+ -->
