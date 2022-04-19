@@ -6,22 +6,21 @@
 - [Matthijs' profile](https://github.com/webbasedcode/documentation/blob/main/doc/members/Matthijs.md)
 - [Vincent's profile](https://github.com/webbasedcode/documentation/blob/main/doc/members/Vincent.md)
 
-[]()
 # [Documentation](https://github.com/webbasedcode/documentation/wiki/documentation)
 - Scenario
-  - [User Stories, Learning Stories & EPIC's]()
+  - [User Stories, Learning Stories & EPIC's](https://github.com/webbasedcode/documentation/wiki/documentation#user-stories-learning-stories--epics)
 
 - Logical
-  - [Class diagram]()
+  - [Class diagram](https://github.com/webbasedcode/documentation/wiki/documentation#class-diagram)
 <!-- [State Diagram]() --> 
 
 - Process
-  - [Sequence Diagram]() 
+  - [Sequence Diagram](https://github.com/webbasedcode/documentation/wiki/documentation#sequence-diagram) 
 <!-- - [Activity diagram]() -->
 
 - Development
-  - [Packages]()
-  - [Component Diagram]()
+  - [Packages](https://github.com/webbasedcode/documentation/wiki/documentation#packages)
+  - [Component Diagram](https://github.com/webbasedcode/documentation/wiki/documentation#component-diagram)
 
 <!-- 
 - Physical
