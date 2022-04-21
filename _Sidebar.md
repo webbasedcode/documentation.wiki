@@ -16,7 +16,7 @@
 
 - Process
   - [Sequence Diagram](https://github.com/webbasedcode/documentation/wiki/documentation#sequence-diagram) 
-<!-- - [Activity diagram]() -->
+  - [Activity diagram](https://github.com/webbasedcode/documentation/wiki/documentation#activity-diagram)
 
 - Development
   - [Packages](https://github.com/webbasedcode/documentation/wiki/documentation#packages)
