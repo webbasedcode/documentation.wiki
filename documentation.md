@@ -9,6 +9,9 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 ## User Stories, Learning Stories & EPIC's
 [link to Jira-bord](https://codelaborative.atlassian.net/)
 
+# Use Case Diagram
+![image of use case diagram](https://github.com/webbasedcode/documentation/blob/main/doc/model/UseCaseDiagram-Codelaborative.jpg)
+
 ***
 
 # Logical
