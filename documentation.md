@@ -30,7 +30,19 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 ### Coder
 ![image of Sequence Diagram of Coder](https://github.com/webbasedcode/documentation/blob/main/doc/model/sequence%20diagram%20-%20codelaborative%20-%20Coder.png)
 
-<!-- ## Activity diagram -->
+## Activity diagram
+### User
+![image of Activity diagram User](https://github.com/webbasedcode/documentation/blob/main/doc/model/activity_diagram/Activity%20Diagram%20-%20Codelaborative%20-%20User.jpg)
+
+### New User
+![image of Activity diagram New User](https://github.com/webbasedcode/documentation/blob/main/doc/model/activity_diagram/Activity%20Diagram%20-%20Codelaborative%20-%20New%20User.jpg)
+
+<!-- ### Admin
+
+
+### Project leader -->
+
+
 
 ***
 
