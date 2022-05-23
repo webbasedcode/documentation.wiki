@@ -14,13 +14,14 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 
 ## Use Case Diagram
 ![image of use case diagram](https://github.com/webbasedcode/documentation/blob/main/doc/model/UseCaseDiagram-Codelaborative.jpg)
-
+onderliggende actoren bezitten dezelfde usecases als de actoren boven zich (bvb: Admin kan ook inloggen)
 ***
 
 # Logical
 ## Class diagram
 ### Conceptual class diagram
 ![image of conceptual domain model](https://github.com/webbasedcode/documentation/blob/main/doc/model/conceptual%20domainmodel%20-%20codelaborative.png)
+2 lijnen wilt zeggen dat het 2 verschillende soorten relaties zijn tussen de 2 klassen
 
 <!-- ## State Diagram --> 
 
@@ -30,15 +31,20 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 ## Sequence Diagram 
 ### Account
 ![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/sequence%20diagram%20-%20codelaborative%20-%20Account.jpg)
+Sequence diagram van de Actor (elke eerste lijn (vanaf actor) is een usecase)
+
 ### Coder
 ![image of Sequence Diagram of Coder](https://github.com/webbasedcode/documentation/blob/main/doc/model/sequence%20diagram%20-%20codelaborative%20-%20Coder.png)
+Sequence diagram van de Coder (elke eerste lijn (vanaf actor) is een usecase)
 
 ## Activity diagram
 ### User
 ![image of Activity diagram User](https://github.com/webbasedcode/documentation/blob/main/doc/model/activity_diagram/Activity%20Diagram%20-%20Codelaborative%20-%20User.png)
+Activity diagram van User
 
 ### New User
 ![image of Activity diagram New User](https://github.com/webbasedcode/documentation/blob/main/doc/model/activity_diagram/Activity%20Diagram%20-%20Codelaborative%20-%20New%20User.jpg)
+Activity diagram van New User
 
 <!-- ### Admin
 
