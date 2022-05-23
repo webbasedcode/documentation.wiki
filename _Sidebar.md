@@ -9,6 +9,7 @@
 # [Documentation](https://github.com/webbasedcode/documentation/wiki/documentation)
 - Scenario
   - [User Stories, Learning Stories & EPIC's](https://github.com/webbasedcode/documentation/wiki/documentation#user-stories-learning-stories--epics)
+  - [Use Case Diagram](https://github.com/webbasedcode/documentation/wiki/documentation#use-case-diagram)
 
 - Logical
   - [Class diagram](https://github.com/webbasedcode/documentation/wiki/documentation#class-diagram)
@@ -19,7 +20,7 @@
   - [Activity diagram](https://github.com/webbasedcode/documentation/wiki/documentation#activity-diagram)
 
 - Development
-  - [Packages](https://github.com/webbasedcode/documentation/wiki/documentation#packages)
+  - [Package diagram](https://github.com/webbasedcode/documentation/wiki/documentation#package-diagram)
   - [Component Diagram](https://github.com/webbasedcode/documentation/wiki/documentation#component-diagram)
 
 <!-- 
