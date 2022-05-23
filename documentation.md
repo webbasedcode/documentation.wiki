@@ -9,7 +9,7 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 ## User Stories, Learning Stories & EPIC's
 [link to Jira-bord](https://codelaborative.atlassian.net/)
 
-# Use Case Diagram
+## Use Case Diagram
 ![image of use case diagram](https://github.com/webbasedcode/documentation/blob/main/doc/model/UseCaseDiagram-Codelaborative.jpg)
 
 ***
@@ -47,11 +47,14 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 ***
 
 # Development
+<!--
 ## Packages
 ### Amount of packages
 ![image of Amount of packages](https://github.com/webbasedcode/documentation/blob/main/doc/model/amount%20of%20packages%20%26%20dependencies.png)
 ### Packages used
 ![image of Packages used](https://github.com/webbasedcode/documentation/blob/main/doc/model/current%20packages%20%26%20dependencies.png)
+-->
+
 ### Package Diagram
 ![image of Package Diagram](https://github.com/webbasedcode/documentation/blob/main/doc/model/Package%20Diagram%20-%20Codelaborative.jpg)
 
