@@ -7,7 +7,7 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 
 # Scenario 
 ## User Stories, Learning Stories
-[link to userstory description](https://github.com/webbasedcode/documentation/wiki/User-Stories-&-Learning-stories-description)
+[link to description](https://github.com/webbasedcode/documentation/wiki/User-Stories-&-Learning-stories-description)
 
 ## Jira (Planning)
 [link to Jira-bord](https://codelaborative.atlassian.net/)
