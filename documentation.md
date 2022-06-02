@@ -13,7 +13,7 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 [link to Jira-bord](https://codelaborative.atlassian.net/)
 
 ## Use Case Diagram
-![image of use case diagram](https://github.com/webbasedcode/documentation/blob/main/doc/model/UseCaseDiagram-Codelaborative.jpg)
+![image of use case diagram](https://github.com/webbasedcode/documentation/blob/main/doc/model/UseCase%20Quintor.drawio.png)
 onderliggende actoren bezitten dezelfde usecases als de actoren boven zich (bvb: Admin kan ook inloggen)
 ***
 
