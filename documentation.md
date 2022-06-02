@@ -14,7 +14,6 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 
 ## Use Case Diagram
 ![image of use case diagram](https://github.com/webbasedcode/documentation/blob/main/doc/model/UseCase%20Quintor.drawio.png)
-onderliggende actoren bezitten dezelfde usecases als de actoren boven zich (bvb: Admin kan ook inloggen)
 ***
 
 # Logical
