@@ -20,6 +20,7 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 ## Class diagram
 ### Conceptual class diagram
 ![image of conceptual domain model](https://github.com/webbasedcode/documentation/blob/main/doc/model/conceptual%20domainmodel%20-%20codelaborative.png)
+
 2 lijnen wilt zeggen dat het 2 verschillende soorten relaties zijn tussen de 2 klassen
 
 <!-- ## State Diagram --> 
@@ -39,10 +40,12 @@ Sequence diagram van de Coder (elke eerste lijn (vanaf actor) is een usecase)
 ## Activity diagram
 ### User
 ![image of Activity diagram User](https://github.com/webbasedcode/documentation/blob/main/doc/model/activity_diagram/Activity%20Diagram%20-%20Codelaborative%20-%20User.png)
+
 Activity diagram van User
 
 ### New User
 ![image of Activity diagram New User](https://github.com/webbasedcode/documentation/blob/main/doc/model/activity_diagram/Activity%20Diagram%20-%20Codelaborative%20-%20New%20User.jpg)
+
 Activity diagram van New User
 
 <!-- ### Admin
