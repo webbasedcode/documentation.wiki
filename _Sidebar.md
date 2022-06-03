@@ -9,6 +9,8 @@
 # [Documentation](https://github.com/webbasedcode/documentation/wiki/documentation)
 - Scenario
   - [User Stories, Learning Stories & EPIC's](https://github.com/webbasedcode/documentation/wiki/documentation#user-stories-learning-stories--epics)
+    - [Descriptions](https://github.com/webbasedcode/documentation/wiki/User-Stories-&-Learning-stories-description-&-Epics)
+    - [Planning](https://codelaborative.atlassian.net/)
   - [Use Case Diagram](https://github.com/webbasedcode/documentation/wiki/documentation#use-case-diagram)
 
 - Logical
