@@ -29,13 +29,28 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 
 # Process
 ## Sequence Diagram 
+### Any User
+![image of Sqeuence Diagram of Any User](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/AcceptLogin.png)
+![image of Sqeuence Diagram of Any User](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/ActionOnLineRedis.png)
+
 ### Account
+![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/sequence%20diagram%20-%20codelaborative%20-%20Account.jpg)
+![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/ActionOnFileTreeOptionCreate.png)
+![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/ActionOnFileTreeOptionDelete.png)
+![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/CreateProject.png)
+![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/DockerRunProject.png)
+![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/SaveFiles.png)
 ![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/sequence%20diagram%20-%20codelaborative%20-%20Account.jpg)
 Sequence diagram van de Actor (elke eerste lijn (vanaf actor) is een usecase)
 
 ### Coder
 ![image of Sequence Diagram of Coder](https://github.com/webbasedcode/documentation/blob/main/doc/model/sequence%20diagram%20-%20codelaborative%20-%20Coder.png)
 Sequence diagram van de Coder (elke eerste lijn (vanaf actor) is een usecase)
+
+### Redis
+![mage of Sequence Diagram of Redis service](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/RedisCheck.png)
+![mage of Sequence Diagram of Redis service](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/RedisWriteToFile.png)
+
 
 ## Activity diagram
 ### User
