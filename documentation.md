@@ -40,7 +40,6 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 ![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/CreateProject.png)
 ![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/DockerRunProject.png)
 ![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/SaveFiles.png)
-![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/sequence%20diagram%20-%20codelaborative%20-%20Account.jpg)
 Sequence diagram van de Actor (elke eerste lijn (vanaf actor) is een usecase)
 
 ### Coder
