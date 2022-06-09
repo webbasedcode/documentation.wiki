@@ -13,13 +13,13 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 [link to Jira-bord](https://codelaborative.atlassian.net/)
 
 ## Use Case Diagram
-![image of use case diagram](https://github.com/webbasedcode/documentation/blob/main/doc/model/UseCase%20Quintor.drawio.png)
+![image of use case diagram](https://github.com/webbasedcode/documentation/blob/main/doc/model/Usecase_diagram/UseCase%20Quintor.drawio.png)
 ***
 
 # Logical
 ## Class diagram
 ### Conceptual class diagram
-![image of conceptual domain model](https://github.com/webbasedcode/documentation/blob/main/doc/model/conceptual%20domainmodel%20-%20codelaborative.png)
+![image of conceptual domain model](https://github.com/webbasedcode/documentation/blob/main/doc/model/Class_diagram/conceptual%20domainmodel%20-%20codelaborative.png)
 
 2 lijnen wilt zeggen dat het 2 verschillende soorten relaties zijn tussen de 2 klassen
 
@@ -34,17 +34,21 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 ![image of Sqeuence Diagram of Any User](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/ActionOnLineRedis.png)
 
 ### Account
-![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/sequence%20diagram%20-%20codelaborative%20-%20Account.jpg)
+![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/sequence%20diagram%20-%20codelaborative%20-%20Account.jpg)
 ![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/ActionOnFileTreeOptionCreate.png)
 ![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/ActionOnFileTreeOptionDelete.png)
 ![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/CreateProject.png)
 ![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/DockerRunProject.png)
 ![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/SaveFiles.png)
+
 Sequence diagram van de Actor (elke eerste lijn (vanaf actor) is een usecase)
 
+
 ### Coder
-![image of Sequence Diagram of Coder](https://github.com/webbasedcode/documentation/blob/main/doc/model/sequence%20diagram%20-%20codelaborative%20-%20Coder.png)
+![image of Sequence Diagram of Coder](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/sequence%20diagram%20-%20codelaborative%20-%20Coder.png)
+
 Sequence diagram van de Coder (elke eerste lijn (vanaf actor) is een usecase)
+
 
 ### Redis
 ![mage of Sequence Diagram of Redis service](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/RedisCheck.png)
@@ -75,16 +79,19 @@ Activity diagram van New User
 <!--
 ## Packages
 ### Amount of packages
-![image of Amount of packages](https://github.com/webbasedcode/documentation/blob/main/doc/model/amount%20of%20packages%20%26%20dependencies.png)
+![image of Amount of packages](https://github.com/webbasedcode/documentation/blob/main/doc/model/Packages/amount%20of%20packages%20%26%20dependencies.png)
 ### Packages used
-![image of Packages used](https://github.com/webbasedcode/documentation/blob/main/doc/model/current%20packages%20%26%20dependencies.png)
+![image of Packages used](https://github.com/webbasedcode/documentation/blob/main/doc/model/Packages/current%20packages%20%26%20dependencies.png)
 -->
 
 ### Package Diagram
-![image of Package Diagram](https://github.com/webbasedcode/documentation/blob/main/doc/model/Package%20Diagram%20-%20Codelaborative.jpg)
+![image of Package Diagram](https://github.com/webbasedcode/documentation/blob/main/doc/model/Packages/Package_diagram/Package%20Diagram%20-%20Codelaborative.jpg)
+
+![image of Package Diagram](https://github.com/webbasedcode/documentation/blob/main/doc/model/Component_diagram/new_Component_diagram.png)
+
 
 ## Component Diagram
-![image of Component Diagram](https://github.com/webbasedcode/documentation/blob/main/doc/model/Component%20Diagram%20-%20Codelaborative.jpg)
+![image of Component Diagram](https://github.com/webbasedcode/documentation/blob/main/doc/model/Component_diagram/Component%20Diagram%20-%20Codelaborative.jpg)
 
 <!-- ***
 
