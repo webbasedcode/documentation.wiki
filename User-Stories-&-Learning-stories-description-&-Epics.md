@@ -6,6 +6,7 @@
 * [COD33: As a programmer I want to be able to create a project so I can start working in it together with a team](https://github.com/webbasedcode/documentation/blob/main/doc/EPIC/COD33.md)
 * [COD35: As a programmer I want to be able to send a message in a chat so I can communicate with the team I'm working with](https://github.com/webbasedcode/documentation/blob/main/doc/EPIC/COD35.md)
 * [COD142: As a programmer I want to be able to see other online programmers](https://github.com/webbasedcode/documentation/blob/main/doc/EPIC/COD142.md)
+* [EXTRA CODs](https://github.com/webbasedcode/documentation/blob/main/doc/EPIC/EXTRA.md)
 
 
 # Learning Stories
