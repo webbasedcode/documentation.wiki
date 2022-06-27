@@ -13,7 +13,7 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 [link to Jira-bord](https://codelaborative.atlassian.net/)
 
 ## Use Case Diagram
-![image of use case diagram](https://github.com/webbasedcode/documentation/blob/main/doc/model/Usecase_diagram/UseCase%20Quintor.drawio.png)
+![image of use case diagram](https://github.com/webbasedcode/documentation/blob/main/doc/model/Usecase_diagram/UseCaseDiagram-Codelaborative.jpg)
 ***
 
 # Logical
