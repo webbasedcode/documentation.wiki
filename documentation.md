@@ -117,10 +117,8 @@ Our current deployment architecture consists of the following Artifacts:
   all changes to files temporarily to a redis cache, and when a save occurs write these to a file 
 
 # Retrospective
-## Sprint 1
-[link to retrospective 1](https://github.com/webbasedcode/documentation/blob/main/doc/retrospective/retrospective1.md)
-
 ## Sprint 2
+[link to retrospective 2](https://github.com/webbasedcode/documentation/blob/main/doc/retrospective/retrospective2.md)
 ## Sprint 3
 ## Sprint 4 -->
 
