@@ -100,16 +100,21 @@ Activity diagram van New User
 ![image of Deployment Diagram](https://raw.githubusercontent.com/webbasedcode/documentation/main/doc/model/Deployment.drawio.png)
 
 Our current deployment architecture consists of the following Artifacts:
-* Spring boot backend
+* Spring boot backend:
+
    The backend of the application, this runs on port 8080 and is where all backend logics and connections to the databases take place 
-* React frontend
+* React frontend:
+
   The frontend of our application, this is written in react and connects to our backend with rest requests and websockets
-* Docker Daemon
+* Docker Daemon:
+
   This is what we use for Containerization of the running code. This runs on port 2376 on the same server as the backend, however if the project is 
   futher expanded it would be highly recommended to replace this with kubernetes and run it on a seperate server. 
-* PostgresSQL database
+* PostgresSQL database:
+
   Our database, this runs on port 5432
-* Redis in memory data store 
+* Redis in memory data store:
+
   Our temporary cache for writing changes to files, due to performance issues associated with regular databases and file writing we've decided to write 
   all changes to files temporarily to a redis cache, and when a save occurs write these to a file 
 
