@@ -98,6 +98,7 @@ Activity diagram van New User
 # Physical
 ## Deployment diagram
 ![image of Deployment Diagram](https://raw.githubusercontent.com/webbasedcode/documentation/main/doc/model/Deployment.drawio.png)
+
 Our current deployment architecture consists of the following Artifacts:
 *Spring boot backend
    The backend of the application, this runs on port 8080 and is where all backend logics and connections to the databases take place 
