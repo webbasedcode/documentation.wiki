@@ -85,8 +85,6 @@ Activity diagram van New User
 -->
 
 ### Package Diagram
-![image of Package Diagram](https://github.com/webbasedcode/documentation/blob/main/doc/model/Packages/Package_diagram/Package%20Diagram%20-%20Codelaborative.jpg)
-
 ![image of Package Diagram](https://github.com/webbasedcode/documentation/blob/main/doc/model/Component_diagram/new_Component_diagram.png)
 
 
