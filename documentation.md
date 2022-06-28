@@ -93,12 +93,12 @@ Activity diagram van New User
 ## Component Diagram
 ![image of Component Diagram](https://raw.githubusercontent.com/webbasedcode/documentation/main/doc/model/Component_diagram/componentDiagram.drawio%20(1).png)
 
-<!-- ***
+
 
 # Physical
 ## Deployment diagram
-
-***  
+![image of Deployment Diagram]
+(https://raw.githubusercontent.com/webbasedcode/documentation/main/doc/model/Deployment.drawio.png)
 
 # Retrospective
 ## Sprint 1
