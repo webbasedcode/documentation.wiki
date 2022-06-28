@@ -27,4 +27,4 @@
 
 
 - Physical
-  - [Deployment diagram](https://raw.githubusercontent.com/webbasedcode/documentation/main/doc/model/Deployment.drawio.png)
+  - [Deployment diagram](https://github.com/webbasedcode/documentation/wiki/documentation#deployment-diagram)
