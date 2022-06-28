@@ -97,8 +97,7 @@ Activity diagram van New User
 
 # Physical
 ## Deployment diagram
-![image of Deployment Diagram]
-(https://raw.githubusercontent.com/webbasedcode/documentation/main/doc/model/Deployment.drawio.png)
+![image of Deployment Diagram](https://raw.githubusercontent.com/webbasedcode/documentation/main/doc/model/Deployment.drawio.png)
 
 # Retrospective
 ## Sprint 1
