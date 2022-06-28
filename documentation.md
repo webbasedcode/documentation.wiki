@@ -19,7 +19,7 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 # Logical
 ## Class diagram
 ### Conceptual class diagram
-![image of conceptual domain model](https://github.com/webbasedcode/documentation/blob/main/doc/model/Class_diagram/conceptual%20domainmodel%20-%20codelaborative.png)
+![image of conceptual domain model](https://github.com/webbasedcode/documentation/blob/main/doc/model/Class_diagram/Conceptual%20class%20diagram%20_%20Codelaborative.drawio.png)
 
 2 lijnen wilt zeggen dat het 2 verschillende soorten relaties zijn tussen de 2 klassen
 
