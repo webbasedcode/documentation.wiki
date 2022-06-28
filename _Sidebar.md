@@ -25,7 +25,6 @@
   - [Package diagram](https://github.com/webbasedcode/documentation/wiki/documentation#package-diagram)
   - [Component Diagram](https://github.com/webbasedcode/documentation/wiki/documentation#component-diagram)
 
-<!-- 
+
 - Physical
-  - [Deployment diagram]()
- -->
+  - [Deployment diagram](https://raw.githubusercontent.com/webbasedcode/documentation/main/doc/model/Deployment.drawio.png)
