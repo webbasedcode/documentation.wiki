@@ -91,7 +91,7 @@ Activity diagram van New User
 
 
 ## Component Diagram
-![image of Component Diagram](https://github.com/webbasedcode/documentation/blob/main/doc/model/Component_diagram/Component%20Diagram%20-%20Codelaborative.jpg)
+![image of Component Diagram](https://raw.githubusercontent.com/webbasedcode/documentation/main/doc/model/Component_diagram/componentDiagram.drawio%20(1).png)
 
 <!-- ***
 
