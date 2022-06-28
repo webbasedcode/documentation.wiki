@@ -120,9 +120,6 @@ Our current deployment architecture consists of the following Artifacts:
 ## Sprint 2
 [link to retrospective 2](https://github.com/webbasedcode/documentation/blob/main/doc/retrospective/retrospective2.md)
 
-## Sprint 3
-[link to retrospective 3](https://github.com/webbasedcode/documentation/blob/main/doc/retrospective/retrospective3.md)
-
 ## Sprint 4 
 [link to retrospective 4](https://github.com/webbasedcode/documentation/blob/main/doc/retrospective/retrospective4.md)
 
