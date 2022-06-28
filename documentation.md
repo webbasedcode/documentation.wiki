@@ -57,12 +57,12 @@ Sequence diagram van de Coder (elke eerste lijn (vanaf actor) is een usecase)
 
 ## Activity diagram
 ### User
-![image of Activity diagram User](https://github.com/webbasedcode/documentation/blob/main/doc/model/activity_diagram/Activity%20Diagram%20-%20Codelaborative%20-%20User.png)
+![image of Activity diagram User](https://github.com/webbasedcode/documentation/blob/main/doc/model/Activity_diagram/Activity%20Diagram%20-%20Codelaborative%20-%20User.png)
 
 Activity diagram van User
 
 ### New User
-![image of Activity diagram New User](https://github.com/webbasedcode/documentation/blob/main/doc/model/activity_diagram/Activity%20Diagram%20-%20Codelaborative%20-%20New%20User.jpg)
+![image of Activity diagram New User](https://github.com/webbasedcode/documentation/blob/main/doc/model/Activity_diagram/Activity%20Diagram%20-%20Codelaborative%20-%20New%20User.jpg)
 
 Activity diagram van New User
 
