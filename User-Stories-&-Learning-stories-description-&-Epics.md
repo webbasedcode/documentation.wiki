@@ -14,6 +14,7 @@
 * [Learning story: OAuth](https://github.com/webbasedcode/documentation/blob/main/doc/learningstories/oauth/oauth.md)
 * [Learning story: Redis](https://github.com/webbasedcode/documentation/blob/main/doc/learningstories/redis/Redis.md)
 * [Learning story: Websockets](https://github.com/webbasedcode/documentation/blob/main/doc/learningstories/websockets/Websockets.md)
+* [Learning story: Running java](https://github.com/webbasedcode/documentation/blob/main/doc/learningstories/runningjava/runningjava.md)
 
 
 \* Contains links to User Story descriptions & Learning Stories
