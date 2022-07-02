@@ -28,13 +28,6 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 ***
 
 # Process
-## Sequence Diagram 
-### Any User
-![image of Sqeuence Diagram of Any User](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/AcceptLogin.png)
-![image of Sqeuence Diagram of Any User](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/ActionOnLineRedis.png)
-
-### Account
-![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/sequence%20diagram%20-%20codelaborative%20-%20Account.jpg)
 
 ![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/DockerRunProject.png)
 ![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/SaveFiles.png)
