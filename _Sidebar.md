@@ -18,8 +18,7 @@
 <!-- [State Diagram]() --> 
 
 - Process
-  - [Sequence Diagram](https://github.com/webbasedcode/documentation/wiki/documentation#sequence-diagram) 
-  - [Activity diagram](https://github.com/webbasedcode/documentation/wiki/documentation#activity-diagram)
+  - [Diagrams of core functionalities](https://github.com/webbasedcode/documentation/wiki/documentation#core-functionalities) 
 
 - Development
   - [Package diagram](https://github.com/webbasedcode/documentation/wiki/documentation#package-diagram)
