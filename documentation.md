@@ -114,7 +114,8 @@ Our current deployment architecture consists of the following Artifacts:
 * Redis in memory data store:
 
   Our temporary cache for writing changes to files, due to performance issues associated with regular databases and file writing we've decided to write 
-  all changes to files temporarily to a redis cache, and when a save occurs write these to a file 
+  all changes to files temporarily to a redis cache, and when a save occurs write these to a file.
+
 Currently all our backend artifcats run on a server on azure, sadly due to azure space being unavailable in europe we have had to use a server in india that causes alot of latency issues.
 
 # Retrospective
