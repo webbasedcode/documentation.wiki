@@ -21,31 +21,39 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 ### Conceptual class diagram
 ![image of conceptual domain model](https://github.com/webbasedcode/documentation/blob/main/doc/model/Class_diagram/Conceptual%20class%20diagram%20_%20Codelaborative.drawio.png)
 
-2 lijnen wilt zeggen dat het 2 verschillende soorten relaties zijn tussen de 2 klassen
+2 lines means there are 2 different relations between the classes
 
 <!-- ## State Diagram --> 
 
 ***
+# Core functionalities
+The current core functionalities are writing code and running code. This page will contain diagrams demonstrating the workings of these. More in-depth diagrams and diagrams of other features can be found on their respective user story descriptions.
+## Running code 
+![image of code running on a docker container](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/DockerRunProject.png)
+Currently to run the project we use docker for containerization, whenever a user presses the run button the application will do the following.
 
-# Process
+ 1. Retrieve the project
+ 2. Save all files of the project stored in the redis cache on the file system 
+ 3. Remove all old Containers and Images associated to the project to make sure there is only 1 container at the time
+ 3. Create an image using a dockerfile and the files from the project
+ 4. Create an container from the image
+ 5. Run the container 
+ 6. Retrieve the logs to get the output of the run code
 
-![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/DockerRunProject.png)
-![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/SaveFiles.png)
+## Saving code
+![image of saving files with redis](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/SaveFiles.png)
 
-Sequence diagram van de Actor (elke eerste lijn (vanaf actor) is een usecase)
+In our application to make sure files aren't written to frequently to the file system and to make sure typing code is response we use a redis cache to store the temporary changes. These changes can then be written by the file system by either running the code, saving the files or are saved automatically every 10 minutes. 
+## Writing code
+![image of Sequence Diagram of writing lines of code](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/RedisWriteToFile.png)
+
+**Please add explaination here 
+### extra details on redis
+![image of Sequence Diagram of Redis check](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/RedisCheck.png)
+
+**Please add explaination here and possibly more diagrams?
 
 
-
-Sequence diagram van de Coder (elke eerste lijn (vanaf actor) is een usecase)
-
-
-### Redis
-![mage of Sequence Diagram of Redis service](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/RedisCheck.png)
-![mage of Sequence Diagram of Redis service](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/RedisWriteToFile.png)
-
-
-### New User
-![image of Activity diagram New User](https://github.com/webbasedcode/documentation/blob/main/doc/model/Activity_diagram/Activity%20Diagram%20-%20Codelaborative%20-%20New%20User.jpg)
 
 ***
 
