@@ -35,17 +35,13 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 
 ### Account
 ![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/sequence%20diagram%20-%20codelaborative%20-%20Account.jpg)
-![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/ActionOnFileTreeOptionCreate.png)
-![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/ActionOnFileTreeOptionDelete.png)
-![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/CreateProject.png)
+
 ![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/DockerRunProject.png)
 ![image of Sequence Diagram of Account](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/SaveFiles.png)
 
 Sequence diagram van de Actor (elke eerste lijn (vanaf actor) is een usecase)
 
 
-### Coder
-![image of Sequence Diagram of Coder](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/sequence%20diagram%20-%20codelaborative%20-%20Coder.png)
 
 Sequence diagram van de Coder (elke eerste lijn (vanaf actor) is een usecase)
 
@@ -55,23 +51,8 @@ Sequence diagram van de Coder (elke eerste lijn (vanaf actor) is een usecase)
 ![mage of Sequence Diagram of Redis service](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/RedisWriteToFile.png)
 
 
-## Activity diagram
-### User
-![image of Activity diagram User](https://github.com/webbasedcode/documentation/blob/main/doc/model/Activity_diagram/Activity%20Diagram%20-%20Codelaborative%20-%20User.png)
-
-Activity diagram van User
-
 ### New User
 ![image of Activity diagram New User](https://github.com/webbasedcode/documentation/blob/main/doc/model/Activity_diagram/Activity%20Diagram%20-%20Codelaborative%20-%20New%20User.jpg)
-
-Activity diagram van New User
-
-<!-- ### Admin
-
-
-### Project leader -->
-
-
 
 ***
 
