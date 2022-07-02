@@ -95,7 +95,7 @@ Activity diagram van New User
 
 # Physical
 ## Deployment diagram
-![image of Deployment Diagram](https://raw.githubusercontent.com/webbasedcode/documentation/main/doc/model/Deployment.drawio.png)
+![image of Deployment Diagram](https://raw.githubusercontent.com/webbasedcode/documentation/main/doc/model/Deploymentv2.drawio.png)
 
 Our current deployment architecture consists of the following Artifacts:
 * Spring boot backend:
@@ -115,6 +115,7 @@ Our current deployment architecture consists of the following Artifacts:
 
   Our temporary cache for writing changes to files, due to performance issues associated with regular databases and file writing we've decided to write 
   all changes to files temporarily to a redis cache, and when a save occurs write these to a file 
+Currently all our backend artifcats run on a server on azure, sadly due to azure space being unavailable in europe we have had to use a server in india that causes alot of latency issues.
 
 # Retrospective
 ## Sprint 2
