@@ -18,7 +18,7 @@ Welcome to the documentation of the in browser coding project called: "Codelabor
 
 # Logical
 ## Class diagram
-### Conceptual class diagram
+### Enhanced class diagram
 ![image of conceptual domain model](https://github.com/webbasedcode/documentation/blob/main/doc/model/Class_diagram/Conceptual%20class%20diagram%20_%20Codelaborative.drawio.png)
 
 2 lines means there are 2 different relations between the classes
