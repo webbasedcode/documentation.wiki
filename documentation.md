@@ -58,22 +58,38 @@ And to make it possible for other users to join the file on a later moment, this
 ![image of Sequence Diagram of Redis check](https://github.com/webbasedcode/documentation/blob/main/doc/model/Sequence_diagram/RedisCheck.png)
 
 Allot of redis parts are linked to the redis check, as well as the automatic saver.
-The redis check is responsible for booting the redis when its not yet turned on, adding a requested file to the redis and adding opened files to the automatic saver. As such its a crucial part to not crash the system. \n
+The redis check is responsible for booting the redis when its not yet turned on, adding a requested file to the redis and adding opened files to the automatic saver. As such its a crucial part to not crash the system.
+
 Redis check steps:
-1. System access redischeck with a projectname and filename \n
-2. Redischeck checks if the redispool is currently active \n
- a. If not active, redischeck opens the redispool \n
-3. Redischeck checks if the key (projectname/filename) exists in the redispool \n
- a. If not, redischeck obtains all lines from fileservice \n
- b. Fileservice checks if the file exists \n
-  I. if not, fileservice throws an FileNotFound exception. \n
- c. Fileservice obtains the file path \n
- d. Fileservices lets the filereader read the file with the obtained path \n
-4. Redischeck sends lines from files to redis. \n
-5. Redischeck checks if the request projectfile is in the current active projectfile list \n
- a. If false redischeck obtains the projectfile \n
- b. Redischeck stores the projectfile \n
- c. Redischeck updates the current time in the projectfile \n
+
+1. System access redischeck with a projectname and filename 
+
+2. Redischeck checks if the redispool is currently active 
+
+ a. If not active, redischeck opens the redispool 
+
+3. Redischeck checks if the key (projectname/filename) exists in the redispool 
+
+ a. If not, redischeck obtains all lines from fileservice 
+
+ b. Fileservice checks if the file exists 
+
+  I. if not, fileservice throws an FileNotFound exception. 
+
+ c. Fileservice obtains the file path
+
+ d. Fileservices lets the filereader read the file with the obtained path
+
+4. Redischeck sends lines from files to redis.
+
+5. Redischeck checks if the request projectfile is in the current active projectfile list
+
+ a. If false redischeck obtains the projectfile
+
+ b. Redischeck stores the projectfile
+
+ c. Redischeck updates the current time in the projectfile
+
 
 
 ***
